@@ -1,0 +1,23 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #fafafa;
+  padding: 20px;
+  text-align: center;
+}
+h1 {
+  margin-bottom: 15px;
+}
+#Snake{
+    width: 350px;
+    margin: auto;
+}
+button{ 
+  padding: 10px 20px;
+  background: #4caf50;
+  border: none;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 8px;
+
+}
